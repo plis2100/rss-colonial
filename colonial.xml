@@ -5,8 +5,17 @@
     <link>https://www.colonial-sfl.com/notas-de-prensa</link>
     <description>Últimas notas de prensa y resultados de Colonial SFL</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:55:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:36:09 +0000</lastBuildDate>
     <ns0:link href="https://www.colonial-sfl.com/notas-de-prensa" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Colonial SFL alcanza los 529 millones de euros en desinversiones, un 6% por encima del objetivo de 500 millones de euros anunciado el año pasado</title>
+      <link>https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-12/NdP_Colonial%20SFL%20alcanza%20los%20529%20millones%20de%20euros%20en%20desinversiones.pdf</link>
+      <description>Colonial SFL alcanza los 529 millones de euros en desinversiones, un 6% por encima del objetivo de 500 millones de euros anunciado el año pasado. Nota de prensa publicada por Colonial SFL.</description>
+      <category>Notas de prensa</category>
+      <guid isPermaLink="true">https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-12/NdP_Colonial%20SFL%20alcanza%20los%20529%20millones%20de%20euros%20en%20desinversiones.pdf</guid>
+      <enclosure url="https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-12/NdP_Colonial%20SFL%20alcanza%20los%20529%20millones%20de%20euros%20en%20desinversiones.pdf" type="application/pdf" length="0" />
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Colonial SFL completa la primera fase de su plan de desinversiones de 500 millones de euros con la venta de Paseo de los Tilos 2-6</title>
       <link>https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-12/NdP_Desinversi%C3%B3n%20Paseo%20de%20los%20Tilos.pdf</link>
@@ -896,15 +905,6 @@
       <guid isPermaLink="true">https://www.colonial-sfl.com/sites/default/files/uploaded-files/2021-11/ndp_emision_de_deuda_abril_2018.pdf</guid>
       <enclosure url="https://www.colonial-sfl.com/sites/default/files/uploaded-files/2021-11/ndp_emision_de_deuda_abril_2018.pdf" type="application/pdf" length="0" />
       <pubDate>Thu, 12 Apr 2018 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Resultados 2017</title>
-      <link>https://www.colonial-sfl.com/sites/default/files/uploaded-files/2021-11/ndp_resultados_2017_0.pdf</link>
-      <description>Resultados 2017. Nota de prensa publicada por Colonial SFL.</description>
-      <category>Notas de prensa</category>
-      <guid isPermaLink="true">https://www.colonial-sfl.com/sites/default/files/uploaded-files/2021-11/ndp_resultados_2017_0.pdf</guid>
-      <enclosure url="https://www.colonial-sfl.com/sites/default/files/uploaded-files/2021-11/ndp_resultados_2017_0.pdf" type="application/pdf" length="0" />
-      <pubDate>Mon, 26 Feb 2018 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
